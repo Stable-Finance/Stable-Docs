@@ -1,0 +1,8 @@
+# local-only files (never published)
+.DS_Store
+_book/
+/*.pdf
+
+# docs site build
+site/node_modules/
+site/dist/
