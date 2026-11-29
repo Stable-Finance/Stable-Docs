@@ -1,0 +1,12 @@
+{
+  "name": "stable-docs-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node build.mjs && python3 -m http.server 5191 -d dist"
+  },
+  "dependencies": {
+    "marked": "^15.0.0"
+  }
+}
