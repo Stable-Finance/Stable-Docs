@@ -169,8 +169,9 @@ ${description ? `<meta name="description" content="${esc(description)}">` : ""}
 ${url ? `<link rel="canonical" href="${SITE}${url}">` : ""}
 <meta property="og:title" content="${esc(pageTitle)}">
 ${description ? `<meta property="og:description" content="${esc(description)}">` : ""}
-<meta name="theme-color" content="#f0e8db" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#16130e" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a101e" media="(prefers-color-scheme: dark)">
+<script>try{var t=localStorage.getItem("stable-docs-theme");if(t==="daylight"||t==="cinematic")document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=Instrument+Serif&display=swap" rel="stylesheet">
@@ -188,6 +189,7 @@ ${description ? `<meta property="og:description" content="${esc(description)}">`
     <div id="results" class="results" role="listbox" hidden></div>
   </div>
   <nav class="links">${HEADER_LINKS}<a class="app" href="https://app.trystable.co">Open app</a></nav>
+  <button class="theme" type="button" aria-label="Switch theme" title="Switch theme"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
 </header>
 <div class="shell">
   <aside id="sidebar" class="sidebar"><nav aria-label="Docs">${nav(current)}</nav><div class="sidebar-links">${HEADER_LINKS}<a href="https://app.trystable.co">Open app</a></div></aside>

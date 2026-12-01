@@ -13,6 +13,13 @@
   scrim.addEventListener("click", () => setNav(false));
   $(".sidebar [aria-current]")?.scrollIntoView({ block: "center" });
 
+  // ---- theme: one tap between Daylight and Cinematic (from system dark, a tap goes to Daylight) ----
+  $(".theme")?.addEventListener("click", () => {
+    const next = document.documentElement.dataset.theme === "daylight" ? "cinematic" : "daylight";
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem("stable-docs-theme", next); } catch (e) {}
+  });
+
   // ---- on this page ----
   const tocLinks = [...document.querySelectorAll(".toc a")];
   if (tocLinks.length) {

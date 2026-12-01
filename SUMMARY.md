@@ -15,21 +15,6 @@
     * [Risk Disclosures](stable-docs/usdx/risk-and-transparency/risk-disclosures.md)
   * [USDX Contract Addresses](stable-docs/usdx/usdx-contract-addresses.md)
 
-## Institutions
-
-* [Tokenization](stable-docs/tokenization/README.md)
-  * [Tokenize Mortgages](stable-docs/tokenization/tokenize-mortgages/README.md)
-    * [Stable Underwriting Guidelines](stable-docs/tokenization/tokenize-mortgages/stable-underwriting-guidelines.md)
-  * [Tokenize Real Estate](stable-docs/tokenization/tokenize-real-estate.md)
-  * [Partner Portal](stable-docs/tokenization/partner-portal.md)
-* [Exchange](stable-docs/exchange/README.md)
-  * [Deposit Mortgages](stable-docs/exchange/deposit-mortgages.md)
-  * [Buy Mortgages](stable-docs/exchange/buy-mortgages.md)
-  * [Liquidity Providers](stable-docs/exchange/liquidity-providers.md)
-* [API Overview](stable-docs/api-overview/README.md)
-  * [Exchange API](stable-docs/api-overview/exchange-api.md)
-  * [USDX API](stable-docs/api-overview/usdx-api.md)
-
 ## Research
 
 * [USDX Whitepaper](usdx-whitepaper/README.md)

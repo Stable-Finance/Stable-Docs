@@ -1,12 +1,12 @@
 ---
-description: Technical and institutional documentation for USDX, tokenized real estate debt, and the Stable protocol.
+description: Documentation for USDX, the dollar that funds US mortgage lending, and the Stable protocol.
 ---
 
 # Stable documentation
 
 ## Mortgage markets, made programmable
 
-Stable brings U.S. mortgage debt onchain and turns real estate collateral into transparent, programmable liquidity. These documents cover USDX, tokenized home debt, institutional integrations, protocol risk, and the underlying technical architecture.
+Stable funds US mortgage lenders with stablecoins. Holders mint USDX with a supported stablecoin; the reserve lends those dollars on mortgage lenders' warehouse lines, and holders who stake earn the interest. These documents cover USDX, its reserve and risks, and the underlying technical architecture.
 
 <a href="stable-docs/usdx/" class="button primary">Explore USDX</a> <a href="https://app.trystable.co" class="button secondary">Open the app</a>
 
@@ -31,14 +31,9 @@ Stable brings U.S. mortgage debt onchain and turns real estate collateral into t
       <td><a href="stable-docs/usdx/">stable-docs/usdx/</a></td>
     </tr>
     <tr>
-      <td><strong>Tokenization</strong></td>
-      <td>Bring mortgages and real estate assets onchain through Stable's institutional workflow.</td>
-      <td><a href="stable-docs/tokenization/">stable-docs/tokenization/</a></td>
-    </tr>
-    <tr>
-      <td><strong>API reference</strong></td>
-      <td>Integrate approved institutional systems with Stable's exchange and USDX infrastructure.</td>
-      <td><a href="stable-docs/api-overview/">stable-docs/api-overview/</a></td>
+      <td><strong>Risk & transparency</strong></td>
+      <td>See what backs USDX today, how loans are underwritten, and the risks holders take.</td>
+      <td><a href="stable-docs/usdx/risk-and-transparency/">stable-docs/usdx/risk-and-transparency/</a></td>
     </tr>
     <tr>
       <td><strong>USDX whitepaper</strong></td>
@@ -54,7 +49,6 @@ Stable brings U.S. mortgage debt onchain and turns real estate collateral into t
 | --- | --- |
 | Evaluate USDX as an institutional asset | [Risk & Transparency](stable-docs/usdx/risk-and-transparency/) |
 | Earn mortgage-backed yield | [Staking USDX](stable-docs/usdx/staking-usdx.md) |
-| Tokenize mortgage assets | [Tokenize Mortgages](stable-docs/tokenization/tokenize-mortgages/) |
 | Verify contracts and official links | [Official Accounts](official-accounts.md) |
 | Review the full protocol architecture | [USDX Whitepaper](usdx-whitepaper/) |
 
