@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Stable Docs
+  structure:
+    - type: space
+      key: space-1
+      title: Stable Docs
+      path: stable-whitepaper
+      default: true
+      content:
+        directory: ./stable-whitepaper
