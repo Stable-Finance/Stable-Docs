@@ -25,7 +25,7 @@ Stable is working towards USDX redemptions with instant settlement (atomic redem
 
 Approved entities that have undergone KYB/KYC can redeem USDX for mortgages, mortgage backed securities, dollar-backed stablecoins, or dollars with various fees and settlement times.
 
-<table><thead><tr><th>Redemption Instrument</th><th width="149.5">Minimum</th><th width="150.046875">Increment</th><th width="149.9609375">Fee</th></tr></thead><tbody><tr><td><strong>Mortgages</strong></td><td>500,000 USDX</td><td>500,000 USDX</td><td>Market Rate</td></tr><tr><td><strong>Mortgage Backed Securities</strong></td><td>1,000,000 USDX</td><td>100,000 USDX</td><td>Market Rate</td></tr><tr><td><strong>USDC</strong></td><td>100 USDX</td><td>1 USDX</td><td>0.5%</td></tr><tr><td><strong>USD Cash (1-3 Days)</strong></td><td>100,000 USDX</td><td>25,000 USDX</td><td>0.5%</td></tr></tbody></table>
+<table><thead><tr><th>Redemption Instrument</th><th width="149.5">Minimum</th><th width="150.046875">Increment</th><th width="149.9609375">Fee</th></tr></thead><tbody><tr><td><strong>Mortgages</strong></td><td>500,000 USDX</td><td>500,000 USDX</td><td>Market Rate</td></tr><tr><td><strong>Mortgage Backed Securities</strong></td><td>1,000,000 USDX</td><td>100,000 USDX</td><td>Market Rate</td></tr><tr><td><strong>USDC</strong></td><td>100 USDX</td><td>1 USDX</td><td>0.20%</td></tr><tr><td><strong>USD Cash (1-3 Days)</strong></td><td>100,000 USDX</td><td>25,000 USDX</td><td>0.5%</td></tr></tbody></table>
 
 If real estate was deposited, and USDX was minted against the value of that real estate, then USDX can be redeemed to pay off the balance of that debt subject to the terms of the relevant agreement(s).
 

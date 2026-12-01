@@ -1,32 +1,47 @@
-/* Stable docs: cream + gold (trystable.co brand), dark follows the system. */
+/* Stable docs themes, matching trystable.co: Daylight (default, white) and Cinematic (warm paper),
+   picked with the header switch and remembered in localStorage. Readers whose system is dark and who
+   have not picked a theme get Bond Desk (navy and brass), the site's dark palette. */
 :root {
-  --bg: #f0e8db; --raised: #e9dfc9; --sidebar: #ebe2d0; --border: #dbc9a8;
-  --fg: #2a2010; --body: #4a3b24; --muted: #6f624c;
-  --gold: #8a6425; --gold-fill: #b38533; --gold-soft: rgba(179, 133, 51, .14);
-  --code-bg: #e6dbc4;
-  --info: #3d5a80; --info-bg: rgba(61, 90, 128, .09);
-  --success: #2e6b31; --success-bg: rgba(46, 125, 50, .10);
-  --warning: #8a5a12; --warning-bg: rgba(179, 133, 51, .16);
-  --danger: #9d3624; --danger-bg: rgba(179, 64, 44, .10);
+  --bg: #ffffff; --raised: #f3f1ec; --sidebar: #f8f7f4; --border: #e6e2db;
+  --fg: #1c1b17; --body: #3a372f; --muted: #6b665b;
+  --gold: #785912; --gold-fill: #9a7420; --gold-soft: rgba(120, 89, 18, .10);
+  --code-bg: #f3f1ec;
+  --info: #3d5a80; --info-bg: rgba(61, 90, 128, .08);
+  --success: #2e6b31; --success-bg: rgba(46, 125, 50, .09);
+  --warning: #7a5410; --warning-bg: rgba(154, 116, 32, .12);
+  --danger: #9d3624; --danger-bg: rgba(179, 64, 44, .09);
   --sans: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
   --serif: "Instrument Serif", Georgia, serif;
   --head: 60px;
   color-scheme: light;
 }
+:root[data-theme="cinematic"] {
+  --bg: #f7f2e9; --raised: #efe7d7; --sidebar: #f2ebdd; --border: #dcd0b7;
+  --fg: #2a2010; --body: #4a3b24; --muted: #6f624c;
+  --gold: #8a6425; --gold-fill: #b38533; --gold-soft: rgba(179, 133, 51, .14);
+  --code-bg: #efe7d7;
+  --warning: #8a5a12; --warning-bg: rgba(179, 133, 51, .16);
+}
 @media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #16130e; --raised: #201b14; --sidebar: #1b1711; --border: #3a3226;
-    --fg: #f3ecdf; --body: #d6ccba; --muted: #a59a86;
-    --gold: #e9cc86; --gold-fill: #e9cc86; --gold-soft: rgba(233, 204, 134, .12);
-    --code-bg: #262017;
+  :root:not([data-theme]) {
+    --bg: #0a101e; --raised: #11192d; --sidebar: #0d1424; --border: #2a3550;
+    --fg: #ede3cf; --body: #d3cab6; --muted: #bdb49e;
+    --gold: #d9b65e; --gold-fill: #d9b65e; --gold-soft: rgba(217, 182, 94, .12);
+    --code-bg: #11192d;
     --info: #9cb8de; --info-bg: rgba(156, 184, 222, .10);
     --success: #8fcf92; --success-bg: rgba(143, 207, 146, .10);
-    --warning: #e9cc86; --warning-bg: rgba(233, 204, 134, .12);
+    --warning: #d9b65e; --warning-bg: rgba(217, 182, 94, .12);
     --danger: #f0a493; --danger-bg: rgba(240, 164, 147, .10);
     color-scheme: dark;
   }
 }
+.theme { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0; border: 1px solid var(--border); border-radius: 50%; background: none; color: var(--fg); cursor: pointer; flex: none; }
+.theme:hover { border-color: var(--gold-fill); color: var(--gold); }
+.theme svg { width: 16px; height: 16px; }
+.theme .sun { display: none; }
+:root[data-theme="cinematic"] .theme .sun { display: block; }
+:root[data-theme="cinematic"] .theme .moon { display: none; }
 * { box-sizing: border-box; }
 html { scroll-padding-top: calc(var(--head) + 16px); -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--body); font: 400 16px/1.7 var(--sans); }

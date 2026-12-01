@@ -6,7 +6,7 @@ description: Understand USDX, the mortgage-backed stablecoin built for global se
 
 ## Real estate stability. Digital asset flexibility.
 
-USDX is a USD-pegged stablecoin backed by a reserve portfolio of U.S. residential mortgages, agency mortgage-backed securities, and liquid reserves. Stable brings the assets, cash flows, and risk controls of mortgage markets onchain for transparent, programmable settlement.
+USDX is a USD-pegged stablecoin whose reserve funds US mortgage lending: warehouse lines for mortgage lenders, plus an onchain liquidity sleeve while the loan book grows. Every line and loan is recorded onchain, so anyone can check what backs USDX.
 
 <a href="https://app.trystable.co/mint" class="button primary">Get USDX</a> <a href="https://trystable.co/reserves" class="button secondary">View reserves</a>
 
