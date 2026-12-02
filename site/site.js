@@ -13,7 +13,7 @@
   scrim.addEventListener("click", () => setNav(false));
   $(".sidebar [aria-current]")?.scrollIntoView({ block: "center" });
 
-  // ---- theme: one tap between Daylight and Cinematic (from system dark, a tap goes to Daylight) ----
+  // ---- theme: one tap between Daylight and Cinematic ----
   $(".theme")?.addEventListener("click", () => {
     const next = document.documentElement.dataset.theme === "daylight" ? "cinematic" : "daylight";
     document.documentElement.dataset.theme = next;
