@@ -24,7 +24,7 @@ The reserve lends on warehouse lines to approved mortgage lenders. Lenders borro
 
 #### 3. Minting
 
-USDX is minted through two surfaces. Anyone can mint permissionlessly by depositing a supported stablecoin and receiving USDX 1:1, less a small mint fee. Institutional partners who have completed KYB/KYC can mint by depositing eligible mortgage collateral — whole loans or agency MBS — and receiving USDX against the mark-to-market value of those assets. Both surfaces route deposits into the same reserve portfolio and produce the same USDX token. See [Minting USDX](../minting-usdx.md) for asset-class eligibility.
+Anyone can mint USDX by depositing a supported stablecoin and receiving USDX 1:1, less a small mint fee. Deposits go into the reserve. See [Minting USDX](../minting-usdx.md).
 
 #### 4. Earning yield (mUSDX)
 
@@ -32,11 +32,11 @@ The reserve generates yield from the interest lenders pay on warehouse lines and
 
 #### 5. Redemption
 
-USDX holders can redeem for dollars against the reserve through a tiered redemption queue (a standard window and an expedited window for a higher fee), or — for approved institutional participants — for the underlying mortgage assets or MBS. Redemption against reserves at par is what anchors the USDX peg. See [Redeeming USDX](../redeeming-usdx.md).
+USDX holders can redeem for stablecoins against the reserve at par, less a small fee, after a short settlement window. Redemption against reserves at par is what anchors the USDX peg. See [Redeeming USDX](../redeeming-usdx.md).
 
 ## Cross-chain
 
-Stable is a launch partner of Chainlink CCIP, as an asset issuer at launch. CCIP vault adapters bring deposits in from other chains. Deployments and addresses are listed in [Official Accounts & Contracts](../../../official-accounts.md).
+USDX is deployed on several networks, each with its own reserve. To move USDX between networks today, redeem on one and mint on the other. Stable is a Chainlink CCIP launch partner, selected as an asset issuer. Deployments and addresses are listed in [Official Accounts & Contracts](../../../official-accounts.md).
 
 ## Whitepaper
 

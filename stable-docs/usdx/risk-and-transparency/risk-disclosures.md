@@ -2,31 +2,27 @@
 
 ### Scope
 
-This page covers material risks affecting **USDX on Solana**. USDX deployments on Base, Monad, and Ethereum have treasury-isolated reserves with no bridging to or from Solana today, so risks affecting those deployments are not in scope and do not flow to Solana USDX holders.
+This page covers material risks affecting **USDX on Solana**. USDX deployments on other networks have treasury-isolated reserves with no bridging to or from Solana today, so risks affecting those deployments are not in scope and do not flow to Solana USDX holders.
 
 ### Credit risk
 
-The mortgage portion of Solana USDX reserves is exposed to borrower default and property value decline. Exposure is mitigated by:
+The reserve lends on warehouse lines to approved US mortgage lenders. If a lender fails to repay, the reserve depends on the mortgages that secure its advances. Exposure is managed by:
 
-* US residential properties only
-* Maximum combined LTV of 85% across all liens on the property at the time of deployment unless a first lien [qualified mortgage](https://www.investopedia.com/terms/q/qualified-mortgage.asp)
-* Lien position recorded on the property (first-lien or second-lien), with the NFT representing a claim on the underlying loan
-* Title, lien, ownership, existing-debt, and insurance verification before any USDX is deployed against a Stable Home Account
-* Per-deployment approval on top of initial Home Account approval
-* Quarterly real estate value reassessment
-* Ongoing monitoring of payment status and lien position
+* Approving each lender before a line is opened, with a limit on each line
+* Securing every advance with a specific closed US residential mortgage
+* Short exposure: a loan typically stays on a line for a few weeks before the lender sells it
+* Recording every line and loan onchain
+* Spreading exposure across more lenders and loans as the book grows
 
-**Second-lien exposure.** A portion of the mortgage book is held in second-lien position, which is subordinate to the senior lienholder in the event of default. Losses on second-lien loans are absorbed before losses on first-lien loans, and recoveries depend on property value net of the senior lien balance. The 85% combined LTV cap limits this exposure.
-
-A severe US housing downturn or a spike in residential mortgage defaults would impair the mortgage reserve and could affect redemption capacity, with second-lien loans absorbing impairment first.
+A lender failure, or a breakdown in the market where lenders sell their loans, would leave the reserve holding mortgages that take longer to turn into cash and may be worth less than the amount advanced.
 
 ### Market risk
 
-Mortgage collateral is valued against US residential real estate prices, which can decline. The first-lien-and-second-lien-with-85%-combined-LTV policy provides buffer, but reserve value moves with the US housing market.
+The mortgages that secure warehouse advances are valued against US home prices and interest rates. Because advances are short, the reserve's exposure to long-term rate moves is limited, but a sharp fall in mortgage prices while a loan is on a line could reduce the value of the collateral.
 
 ### Liquidity risk
 
-Mortgage collateral is not natively liquid. Solana USDX mitigates this by holding a portion of reserves in USDC — either idle against pending redemptions or deployed into on-chain lending pools (Kamino, Jupiter Lend) that are callable on a short timescale. Under a simultaneous redemption surge and a frozen secondary market for residential mortgages, permissionless redemptions may run at the longer end of the 24-hour-to-7-day processing window.
+Mortgage loans are not instantly liquid. The reserve holds an onchain liquidity sleeve of stablecoins, either idle against pending redemptions or deployed into onchain lending markets (Kamino, Jupiter Lend) that can be withdrawn quickly. Redemptions normally settle within 24 hours. Under a redemption surge combined with stress in onchain lending markets, settlement can take longer.
 
 ### Peg risk
 
@@ -38,13 +34,13 @@ Solana USDX depends on:
 
 * **On-chain venues holding reserves:** Kamino, Jupiter Lend
 * **On-chain venues supporting peg defense:** Raydium (primary USDX/USDC liquidity), Jupiter (swap routing), Helius (RPC), Alchemy (Yellowstone gRPC stream)
-* **Off-chain counterparties:** Stable (servicer for Home Account loans), third-party servicers for non-Home-Account loans
+* **Off-chain counterparties:** the mortgage lenders that borrow on warehouse lines, and the banks and custodians that hold dollars
 
 Failure of any of these counterparties may impair reserves, delay redemptions, or degrade peg defense.
 
 ### Regulatory risk
 
-USDX on Solana is backed by mortgages on US residential real property, which are subject to US mortgage regulation. Stable Home Accounts involve KYC/AML and title verification of US consumers. Changes in law, regulatory interpretation, or enforcement posture could affect the availability of eligible collateral, servicing arrangements, the legal characterization of USDX, or the set of available redemption paths.
+USDX's reserve funds US mortgage lending, which is subject to US mortgage and lending regulation. Changes in law, regulatory interpretation, or enforcement posture could affect the lenders the reserve can fund, the legal characterization of USDX, or the set of available redemption paths.
 
 ### Governance / admin risk
 

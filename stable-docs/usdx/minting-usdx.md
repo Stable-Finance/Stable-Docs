@@ -1,49 +1,31 @@
 ---
-description: Learn how individuals and approved institutions mint or acquire USDX.
+description: How to mint USDX with stablecoins.
 ---
 
 # Minting USDX
 
-## Access USDX with liquid or real-world assets
+## Mint with a stablecoin
 
-Users can acquire USDX by depositing approved stablecoins through Stable's app. Approved institutional partners can also submit mortgages, mortgage-backed securities, and tokenized real estate for underwriting and eligible issuance.
+Anyone can mint USDX by depositing a supported stablecoin in the Stable app. You receive USDX 1:1, less the mint fee. Your deposit goes into the USDX reserve, which funds warehouse lines to US mortgage lenders.
 
-<a href="https://app.trystable.co/mint" class="button primary">Open mint</a> <a href="https://forms.gle/94f8QiwnDVgi8A9o7" class="button secondary">Partner with Stable</a>
+<a href="https://app.trystable.co/mint" class="button primary">Open mint</a> <a href="https://trystable.co/reserves" class="button secondary">View reserves</a>
 
-{% hint style="warning" %}
-Stable may limit accepted assets by type, jurisdiction, concentration, liquidity, or risk profile. Institutional asset deposits require approval and applicable KYC/KYB checks.
-{% endhint %}
+<table><thead><tr><th>Network</th><th>Deposit</th><th>Mint fee</th></tr></thead><tbody><tr><td><strong>Solana</strong></td><td>USDC</td><td>0.10% (minimum $0.10)</td></tr><tr><td><strong>Robinhood Chain</strong></td><td>USDG</td><td>Shown in the app</td></tr></tbody></table>
 
-## Supported issuance paths
-
-<table data-view="cards">
-  <thead><tr><th></th><th></th></tr></thead>
-  <tbody>
-    <tr><td><strong>Stablecoins</strong></td><td>Swap approved assets such as USDC, USDT, or USDG for USDX through the app, subject to network availability.</td></tr>
-    <tr><td><strong>Mortgages</strong></td><td>Approved partners may deposit eligible residential, commercial, farm, or land loans after underwriting.</td></tr>
-    <tr><td><strong>Mortgage-backed securities</strong></td><td>Eligible agency, private-label, partner-issued, or Stable-tokenized MBS may be accepted after review.</td></tr>
-    <tr><td><strong>Real estate equity</strong></td><td>Approved tokenized property equity may support a conditional line of credit for on-demand USDX issuance.</td></tr>
-  </tbody>
-</table>
-
-## Mortgage eligibility
-
-Eligible mortgage assets may include:
-
-- Mortgages originated by approved Stable partners.
-- Mortgages previously reviewed and approved by Stable.
-- Qualifying Fannie Mae, Freddie Mac, and Ginnie Mae mortgages.
-- Select U.S. non-qualified, commercial, farm, and land loans.
-
-## Mortgage-backed securities
-
-Eligible securities may include Stable-tokenized MBS, approved partner-issued MBS, Uniform Mortgage-Backed Securities, and select private-label MBS.
-
-## Real estate equity
-
-Real estate assets must be tokenized through Stable and may require several business days for underwriting and documentation. Approval does not immediately mint USDX; it establishes an eligible conditional credit line that can be drawn over a defined period through a [Stable Home Account](https://account.trystable.co/).
+Minting is permissionless, onchain and settles in the same transaction. USDX can also be bought on decentralized exchanges. Each network has its own reserve: to move USDX between networks, redeem on one and mint on the other. See [Official Accounts & Contracts](../../official-accounts.md) for addresses.
 
 {% hint style="info" %}
-For the current reserve composition and issuance metrics, visit [Reserves & Transparency](https://trystable.co/reserves).
+Fees, minimums and supply caps are set onchain and shown in the app before you confirm. They can change.
 {% endhint %}
 
+## Large mints
+
+Institutions minting large amounts can contact the team for help with execution and settlement. The result is the same USDX token, backed by the same reserve.
+
+<a href="mailto:m@trystable.co?subject=Large%20mint%20or%20redemption" class="button secondary">Contact the team</a>
+
+## Where your deposit goes
+
+Deposits fund the reserve: warehouse lines to approved mortgage lenders, plus an onchain liquidity sleeve that keeps dollars ready for redemptions while the loan book grows. Lenders borrow the dollars backing USDX, never USDX itself. See [How USDX Works](how-usdx-works/) and [Reserves & Transparency](https://trystable.co/reserves).
+
+To earn the reserve's yield, stake USDX for [mUSDX](staking-usdx.md).
