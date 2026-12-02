@@ -15,6 +15,10 @@
     * [Risk Disclosures](stable-docs/usdx/risk-and-transparency/risk-disclosures.md)
   * [USDX Contract Addresses](stable-docs/usdx/usdx-contract-addresses.md)
 
+## Company
+
+* [Roadmap](roadmap.md)
+
 ## Research
 
 * [USDX Whitepaper](usdx-whitepaper/README.md)
