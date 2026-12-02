@@ -4,42 +4,24 @@
 
 This page describes how collateral enters the USDX reserve, how it is monitored, and how the peg is defended on Solana.
 
-### Borrower-side approval
+### Lender approval
 
-#### Stable Home Accounts
+The reserve lends only to approved US mortgage lenders. Before a warehouse line is opened, Stable reviews the lender, sets a limit on the line and agrees the terms. Lenders borrow the dollars backing USDX, never USDX itself.
 
-Before any USDX is deployed against a Stable Home Account, the account holder must pass:
+### What secures each advance
 
-1. KYC / AML verification
-2. Title check on the subject property
-3. Lien check (existing encumbrances and position)
-4. Proof of ownership
-5. Verification of existing debts
-6. Verification of current property insurance
-
-After the account is approved, **each individual deployment of USDX against the account's home equity is separately approved**. Account approval does not automatically authorize any specific mint.
-
-#### Institutional partners
-
-Partners who wish to mint USDX with anything other than USDC, or redeem for anything other than USDC on Solana, go through KYB via the Stable partner portal. These flows are B2B-only and will remain so. See Minting USDX and Redeeming USDX for asset-class eligibility and minimums.
-
-### Collateral-side diligence — mortgages
-
-* **Geography:** US real property only
-* **Property type:** Residential only
-* **Lien position:** First-lien and second-lien permitted
-* **Maximum combined LTV:** 85% across all liens on the property (senior liens and Stable's lien combined) unless a first lien [qualified mortgage](https://www.investopedia.com/terms/q/qualified-mortgage.asp)
-* **Loan type:** Mortgages on US residential real property, represented on-chain as NFTs with recorded liens on the underlying property
-* **Servicing:** Loans originated through Stable Home Accounts are serviced by Stable. Loans originated outside Stable Home Accounts are serviced by their respective third-party servicers.
+* **Geography:** US residential real property only
+* **Collateral:** each advance is tied to a specific closed mortgage
+* **Duration:** short; a loan typically stays on a line for a few weeks, until the lender sells it
+* **Record:** every line and loan is recorded onchain
 
 ### Ongoing monitoring
 
-Loans in the reserve are monitored for:
+Stable monitors each line for:
 
-* Payment status (current / 30 / 60 / 90+ delinquent)
-* Insurance renewal and coverage
-* Lien position changes (junior liens, tax liens)
-* Collateral value reassessment on a **quarterly** cadence
+* Balance against its limit
+* How long each loan has been on the line
+* Loans that have not sold within the expected window
 
 ### Peg stability on Solana
 
@@ -57,6 +39,5 @@ A 5-minute cron-based rebalancing pass runs as a fallback in case the real-time 
 
 ### Current minting and redemption operations
 
-* **Minting with USDC** is permissionless via [app.trystable.co](https://app.trystable.co) and is instant. Minting with mortgages, MBS, or real estate equity is B2B-only through the partner portal.
-* **Redemption for USDC** is permissionless via [app.trystable.co](https://app.trystable.co) and settles within **24 hours to 7 days** depending on the fee selected by the redeemer. Redemption for any other asset type is B2B-only.
-* Minting and redemption will both move to KYC/KYB-gated flows in the future. The B2B-only rule for non-USDC mints and non-USDC redemptions on Solana is unchanged.
+* **Minting** with supported stablecoins is permissionless via [app.trystable.co](https://app.trystable.co) and settles in the same transaction. See [Minting USDX](../minting-usdx.md).
+* **Redemption** for stablecoins is permissionless via [app.trystable.co](https://app.trystable.co) at a 0.20% fee and settles within 24 hours. See [Redeeming USDX](../redeeming-usdx.md).

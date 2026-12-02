@@ -2,30 +2,21 @@
 
 ### Scope
 
-This page describes reserves backing **USDX on Solana**. USDX is also deployed to Base, Monad, Ethereum, Robinhood Chain, and Arbitrum One, but those deployments are treasury-isolated per chain and are not bridgeable to or from Solana today, so Solana USDX is backed only by reserves held on behalf of Solana USDX holders.
+This page describes reserves backing **USDX on Solana**. USDX is also live on other networks, including Robinhood Chain, but each has its own reserve and are not bridgeable to or from Solana today, so Solana USDX is backed only by reserves held on behalf of Solana USDX holders.
 
 ### Reserve composition
 
 Solana USDX is currently backed by two things:
 
-* **Mortgage NFTs.** First-lien and second-lien mortgages on US residential real property, represented on-chain as NFTs. Each NFT corresponds to a specific loan with a recorded lien on the underlying property. See How USDX Works for the Debt NFT framework.
-* **On-chain USDC reserves.** USDC deployed into Kamino and Jupiter Lend, where it earns low-risk permissionless-lending-market yield while remaining callable on a short timescale. USDC may also be held idle against a pending redemption rather than deployed.
+* **Warehouse lines.** Short-term lines to approved US mortgage lenders, each advance secured by a specific closed residential mortgage. Every line and loan is a position recorded onchain. See [How USDX Works](../how-usdx-works/).
+* **Onchain liquidity sleeve.** USDC deployed into Kamino and Jupiter Lend, where it earns low-risk permissionless-lending-market yield while remaining callable on a short timescale. USDC may also be held idle against a pending redemption rather than deployed.
 
 ### How USDC minting flows into reserves
 
 When USDX is minted against USDC on Solana, the incoming USDC is deployed according to current reserve policy:
 
 1. If there is a pending redemption that matches the inflow, the USDC is held against that redemption and not deployed.
-2. Otherwise, the USDC is deployed into Kamino or Jupiter Lend.
-
-### Stable Home Accounts — lien-backed mints
-
-USDX minted against a Stable Home Account's home equity is backed by two instruments:
-
-1. A lien on the underlying US residential property
-2. A mortgage debt instrument evidencing the obligation
-
-Home Accounts are subject to a layered approval process before any USDX is deployed against them. See Underwriting & Risk Management for the full approval flow.
+2. Otherwise, the USDC is lent on warehouse lines or deployed into Kamino or Jupiter Lend until it is lent.
 
 ### Custody
 
@@ -35,8 +26,6 @@ Home Accounts are subject to a layered approval process before any USDX is deplo
 ### Proof of Reserves
 
 * **On-chain USDC reserves** are fully verifiable in real time via the published program and vault addresses.
-* **Mortgage collateral** is held on-chain as NFTs, each corresponding to a specific loan with a recorded lien on the underlying US residential property.&#x20;
-  * The NFT collection and its ownership are independently verifiable on Solana.&#x20;
-  * See Contract Addresses for the mortgage NFT collection address.
+* **Warehouse lines and loans** are recorded onchain as positions with a matching NFT, so the amount lent and outstanding is independently verifiable on Solana. See Contract Addresses for the collection address.
 
-Stable hosts a Reserves & Transparency page at [trystable.co/reserves](https://trystable.co/reserves) that displays a near real time report on mortgages, reserves, and the health of USDX including links to relevant addresses, collections, and documentation.
+Stable hosts a Reserves & Transparency page at [trystable.co/reserves](https://trystable.co/reserves) that displays a near real time report on lending, reserves, and the health of USDX including links to relevant addresses, collections, and documentation.

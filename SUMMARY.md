@@ -5,7 +5,7 @@
 * [Stable Documentation](README.md)
 * [USDX](stable-docs/usdx/README.md)
   * [How USDX Works](stable-docs/usdx/how-usdx-works/README.md)
-    * [Hedging Volatility](stable-docs/usdx/how-usdx-works/hedging-volatility.md)
+    * [Managing Risk](stable-docs/usdx/how-usdx-works/hedging-volatility.md)
   * [Minting USDX](stable-docs/usdx/minting-usdx.md)
   * [Redeeming USDX](stable-docs/usdx/redeeming-usdx.md)
   * [Staking USDX](stable-docs/usdx/staking-usdx.md)
