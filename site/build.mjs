@@ -169,8 +169,7 @@ ${description ? `<meta name="description" content="${esc(description)}">` : ""}
 ${url ? `<link rel="canonical" href="${SITE}${url}">` : ""}
 <meta property="og:title" content="${esc(pageTitle)}">
 ${description ? `<meta property="og:description" content="${esc(description)}">` : ""}
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0a101e" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff">
 <script>try{var t=localStorage.getItem("stable-docs-theme");if(t==="daylight"||t==="cinematic")document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
